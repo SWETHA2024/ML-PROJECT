@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block content %}
+
+    <div class="result-container">
+        <h2>Prediction Result</h2>
+        <p><strong>Predicted Disease:</strong> {{ label }}</p>
+        <h3>Precautionary Measures:</h3>
+        <ul class="precaution-list">
+            {% for measure in measures %}
+                <li>{{ measure }}</li>
+            {% endfor %}
+        </ul>
+        <a class="back-link" href="{{ url_for('home') }}">Go back</a>
+    </div>
+{% endblock %}
